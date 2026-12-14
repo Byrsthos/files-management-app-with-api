@@ -22,7 +22,7 @@ export async function fileRoutes(fastify: FastifyInstance) {
             return;
         }
 
-        const allowedTypes = ['image/jpeg', 'image/png', 'image/gif', 'image/webp', 'image/svg+xml', 'application/pdf', 'text/plain'];
+        const allowedTypes = ['image/jpeg', 'image/png', 'image/gif', 'image/webp', 'image/svg+xml', 'application/pdf', 'text/plain', 'audio/mpeg', 'audio/mp4', 'audio/x-m4a', 'audio/wav', 'audio/x-wav', 'audio/ogg', 'audio/webm'];
         if (!allowedTypes.includes(data.mimetype || '')) {
             reply.code(400).send({ error: 'File type not allowed' });
             return;
